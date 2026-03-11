@@ -1,0 +1,98 @@
+body {
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  color: #333;
+  text-align: center;
+}
+
+section {
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  max-width: 600px;
+  background-color: white;
+}
+
+section img {
+  display: block;
+  margin: 10px auto;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border:#f4b183 2px solid ;
+}
+
+nav a {
+  text-decoration: none;
+  color: #0077cc;  /* أزرق معتدل */
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #004a86; /* أزرق غامق للـhover */
+}
+
+nav li {
+  margin: 0 10px;
+  color: #0077cc;
+}
+
+.music-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.music-section th, .music-section td {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid #333;
+}
+.music-section th {
+  background-color: #f4b183;
+  color: #fff;
+}
+.music-section tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Footer style */
+footer {
+  text-align: center;
+  padding: 15px 10px;
+  background-color: #f4f4f4;
+  border-top: 2px solid #ccc;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #333;
+}
+
+footer a {
+  color: #0077cc; /* أزرق معتدل */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  color: #004a86; /* أزرق غامق عند hover */
+}
+
+nav a.active {
+  color: #f4b183; /* أي لون يعجبك */
+  pointer-events: none; /* لو عايز تمنع إعادة تحميل نفس الصفحة */
+}
+
+nav a:hover {
+  color: #f4b183;
+}
+
